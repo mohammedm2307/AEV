@@ -1,0 +1,8 @@
+<launch>
+  <node name="gps_driver_node" pkg="nmea_navsat_driver" type="nmea_serial_driver" output="screen">
+    <param name="port" value="/dev/ttyUSB0"/>
+    <param name="baud" value="9600"/>
+  </node>
+
+  <node name="my_gps_sub" pkg="gps_pkg" type="gps_sub" output="screen"/>
+</launch>
